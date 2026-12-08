@@ -1,0 +1,1187 @@
+/* =====================================================
+   GERENCIAR TRILHA - EDULOGIC
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+
+    font-family: 'Poppins', sans-serif;
+
+    background: #f4f7fb;
+    color: #08254c;
+}
+
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.trilha-sidebar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+    bottom: 0;
+
+    width: 220px;
+    min-height: 100vh;
+
+    padding: 22px 10px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: linear-gradient(
+        180deg,
+        #062545 0%,
+        #07375e 55%,
+        #07507b 100%
+    );
+
+    z-index: 100;
+}
+
+
+/* LOGO */
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0 18px 26px;
+}
+
+.logo-icone {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #2bd5c4;
+    color: #063052;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.sidebar-logo span {
+    color: #ffffff;
+
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+/* MENU */
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar-menu a {
+    position: relative;
+
+    min-height: 49px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 0 18px;
+
+    color: #ffffff;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: 0.2s;
+}
+
+.sidebar-menu a i {
+    width: 19px;
+
+    text-align: center;
+
+    font-size: 15px;
+}
+
+.sidebar-menu a:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-menu a.ativo {
+    background: rgba(29, 124, 203, 0.36);
+}
+
+.sidebar-menu a.ativo::before {
+    content: '';
+
+    position: absolute;
+
+    left: 0;
+    top: 10px;
+    bottom: 10px;
+
+    width: 3px;
+
+    background: #25d6c5;
+
+    border-radius: 0 5px 5px 0;
+}
+
+
+/* FRASE */
+
+.sidebar-frase {
+    margin-top: auto;
+
+    padding: 0 20px 8px;
+
+    color: #ffffff;
+}
+
+.frase-linha {
+    width: 38px;
+    height: 3px;
+
+    margin-bottom: 15px;
+
+    background: #25d6c5;
+
+    border-radius: 5px;
+}
+
+.sidebar-frase p {
+    margin: 0;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   CONTEÚDO PRINCIPAL
+===================================================== */
+
+.trilha-main {
+    min-height: 100vh;
+
+    margin-left: 220px;
+
+    padding: 0 28px 40px;
+}
+
+
+/* =====================================================
+   TOPBAR
+===================================================== */
+
+.trilha-topbar {
+    min-height: 88px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+/* TÍTULO */
+
+.titulo-pagina {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.titulo-pagina-icone {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e8f2ff;
+    color: #1677f2;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+}
+
+.titulo-pagina h1 {
+    margin: 0;
+
+    color: #08254c;
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.titulo-pagina p {
+    margin: 3px 0 0;
+
+    color: #63758d;
+
+    font-size: 11px;
+}
+
+
+/* PROFESSOR */
+
+.professor-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.notificacao {
+    position: relative;
+
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #08254c;
+
+    font-size: 15px;
+}
+
+.notificacao span {
+    position: absolute;
+
+    top: 5px;
+    right: 6px;
+
+    width: 6px;
+    height: 6px;
+
+    background: #ff4f64;
+
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+}
+
+.professor-divisor {
+    width: 1px;
+    height: 29px;
+
+    margin: 0 5px;
+
+    background: #dde5ee;
+}
+
+.professor-avatar {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #08254c;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.professor-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.professor-info strong {
+    color: #08254c;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.professor-info span {
+    margin-top: 1px;
+
+    color: #718096;
+
+    font-size: 9px;
+}
+
+.professor-seta {
+    margin-left: 5px;
+
+    color: #08254c;
+
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   BANNER
+===================================================== */
+
+.trilha-banner {
+    min-height: 100px;
+
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+
+    overflow: hidden;
+
+    margin-bottom: 18px;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        110deg,
+        #07315a 0%,
+        #064d70 72%,
+        #087f87 100%
+    );
+
+    border-radius: 15px;
+}
+
+.banner-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 20px 24px;
+}
+
+.banner-icone {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: rgba(13, 196, 195, 0.18);
+    color: #27dfd0;
+
+    border-radius: 12px;
+
+    font-size: 23px;
+}
+
+.banner-conteudo h2 {
+    margin: 0;
+
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.banner-conteudo p {
+    margin: 5px 0 0;
+
+    color: #e4f1f7;
+
+    font-size: 11px;
+}
+
+.banner-direita {
+    min-width: 245px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    padding: 15px 24px;
+
+    color: #25d6c5;
+
+    background: rgba(11, 146, 149, 0.27);
+}
+
+.banner-direita i {
+    font-size: 34px;
+}
+
+.banner-direita strong {
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+
+/* =====================================================
+   RESUMO
+===================================================== */
+
+.resumo-trilha {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 14px;
+
+    margin-bottom: 16px;
+}
+
+.resumo-card {
+    min-height: 82px;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 14px 17px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4eaf1;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 14px rgba(13, 45, 80, 0.035);
+}
+
+.resumo-icone {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    font-size: 17px;
+}
+
+.resumo-icone.roxo {
+    background: #eee9ff;
+    color: #7950f2;
+}
+
+.resumo-icone.verde {
+    background: #dcf8e8;
+    color: #12b76a;
+}
+
+.resumo-icone.vermelho {
+    background: #ffe7e9;
+    color: #ff5263;
+}
+
+.resumo-icone.amarelo {
+    background: #fff4d8;
+    color: #dca900;
+}
+
+.resumo-card > div:last-child {
+    display: flex;
+    flex-direction: column;
+}
+
+.resumo-card strong {
+    color: #08254c;
+
+    font-size: 19px;
+    line-height: 1.1;
+}
+
+.resumo-card span {
+    margin-top: 5px;
+
+    color: #62748c;
+
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   FILTROS
+===================================================== */
+
+.barra-filtros {
+    min-height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-bottom: 16px;
+
+    padding: 8px 12px;
+
+    background: #ffffff;
+
+    border: 1px solid #e3eaf2;
+    border-radius: 11px;
+}
+
+.filtro-nivel {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    color: #1677f2;
+}
+
+.filtro-nivel > i {
+    position: absolute;
+
+    left: 12px;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+    font-size: 12px;
+}
+
+.filtro-nivel select {
+    min-width: 165px;
+
+    height: 36px;
+
+    padding: 0 35px;
+
+    color: #175da8;
+    background: #ffffff;
+
+    border: 1px solid #d7e2ed;
+    border-radius: 8px;
+
+    outline: none;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+
+    cursor: pointer;
+}
+
+.busca-modulo {
+    position: relative;
+
+    width: 300px;
+
+    display: flex;
+    align-items: center;
+}
+
+.busca-modulo i {
+    position: absolute;
+
+    left: 12px;
+
+    color: #1677f2;
+
+    font-size: 12px;
+}
+
+.busca-modulo input {
+    width: 100%;
+    height: 36px;
+
+    padding: 0 12px 0 34px;
+
+    color: #08254c;
+    background: #ffffff;
+
+    border: 1px solid #d7e2ed;
+    border-radius: 8px;
+
+    outline: none;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+
+    transition: 0.2s;
+}
+
+.busca-modulo input::placeholder {
+    color: #9aabc0;
+}
+
+.busca-modulo input:focus {
+    border-color: #7ab6ff;
+
+    box-shadow: 0 0 0 3px rgba(22, 119, 242, 0.08);
+}
+
+
+/* =====================================================
+   GRID DOS MÓDULOS
+===================================================== */
+
+.modulos-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 15px;
+
+    align-items: stretch;
+}
+
+
+/* =====================================================
+   CARD DO MÓDULO
+===================================================== */
+
+.modulo-card {
+    position: relative;
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 13px;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe7f0;
+     border-top: 3px solid #1685f8;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(14, 47, 82, 0.035);
+
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s,
+        border-color 0.2s;
+}
+
+.modulo-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 22px rgba(14, 47, 82, 0.08);
+}
+
+
+
+/* =====================================================
+   CORES DOS CARDS POR NÍVEL
+===================================================== */
+
+/* BÁSICO */
+.modulo-card.basico {
+    border-top: 3px solid #2388f2;
+}
+
+/* INTERMEDIÁRIO */
+.modulo-card.intermediario {
+    border-top: 3px solid #17c964;
+}
+
+/* AVANÇADO */
+.modulo-card.avancado {
+    border-top: 3px solid #ef4444;
+}
+
+/* PROJETO FINAL */
+.modulo-card.projeto-final {
+    border-top: 3px solid #9333b8;
+}
+
+/* =====================================================
+   CABEÇALHO DO CARD
+===================================================== */
+
+.modulo-card-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    margin-bottom: 10px;
+}
+
+.nivel-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 5px 8px;
+
+    border-radius: 7px;
+
+    font-size: 9px;
+    font-weight: 500;
+}
+
+.nivel-badge i {
+    font-size: 7px;
+}
+
+
+/* BÁSICO */
+
+.basico .nivel-badge {
+    color: #1267c5;
+    background: #dcedff;
+}
+
+
+/* INTERMEDIÁRIO */
+
+.intermediario .nivel-badge {
+    color: #099653;
+    background: #dcf8e8;
+}
+
+
+/* AVANÇADO */
+
+.avancado .nivel-badge {
+    color: #d83a47;
+    background: #ffe2e4;
+}
+.projeto-final .nivel-badge {
+    color: #9333b8;
+    background: #f3e8ff;
+}
+
+.numero-modulo {
+    color: #3e5c7d;
+
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   TEXTO DO MÓDULO
+===================================================== */
+
+.modulo-titulo {
+    min-height: 43px;
+
+    margin: 0 0 8px;
+
+    color: #08254c;
+
+    font-size: 14px;
+    line-height: 1.45;
+    font-weight: 600;
+}
+
+.modulo-descricao {
+    min-height: 46px;
+
+    margin: 0 0 10px;
+
+    color: #244e7b;
+
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   OBJETIVO
+===================================================== */
+
+.modulo-objetivo {
+    min-height: 72px;
+
+    margin-bottom: 10px;
+
+    padding: 9px 10px;
+
+    background: #f4f7fa;
+
+    border-left: 3px solid #1685f8;
+    border-radius: 7px;
+}
+
+.modulo-card.basico .modulo-objetivo {
+    border-left-color: #2388f2;
+}
+
+.modulo-card.intermediario .modulo-objetivo {
+    border-left-color: #17c964;
+}
+
+.modulo-card.avancado .modulo-objetivo {
+    border-left-color: #ef4444;
+}
+
+.modulo-card.projeto-final .modulo-objetivo {
+    border-left-color: #9333b8;
+}
+.modulo-objetivo strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #08254c;
+
+    font-size: 10px;
+}
+
+.modulo-objetivo p {
+    margin: 0;
+
+    color: #244e7b;
+
+    font-size: 9.5px;
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   ESTATÍSTICAS DO MÓDULO
+===================================================== */
+
+.modulo-stats {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    margin-top: auto;
+
+    border-top: 1px solid #e7edf3;
+    border-bottom: 1px solid #e7edf3;
+}
+
+.modulo-stat {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 3px;
+
+    border-right: 1px solid #e7edf3;
+
+    text-align: center;
+}
+
+.modulo-stat:last-child {
+    border-right: none;
+}
+
+.modulo-stat i {
+    margin-bottom: 5px;
+
+    font-size: 13px;
+}
+
+.modulo-stat strong {
+    color: #08254c;
+
+    font-size: 14px;
+}
+
+.modulo-stat span {
+    margin-top: 2px;
+
+    color: #65788e;
+
+    font-size: 8px;
+}
+
+
+/* CORES DOS ÍCONES */
+
+.modulo-stat.pdf i {
+    color: #ff5364;
+}
+
+.modulo-stat.texto i {
+    color: #1685f8;
+}
+
+.modulo-stat.video i {
+    color: #12bd69;
+}
+
+.modulo-stat.exercicio i {
+    color: #8057ed;
+}
+
+
+/* =====================================================
+   BOTÃO
+===================================================== */
+
+.modulo-acao {
+    margin-top: 10px;
+}
+
+.modulo-acao a {
+    min-height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 8px 10px;
+
+    color: #ffffff;
+    background: #1685f8;
+
+    border-radius: 7px;
+
+    text-decoration: none;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.modulo-acao a .fa-arrow-right {
+    margin-left: 2px;
+
+    font-size: 8px;
+}
+
+.modulo-acao a:hover {
+    background: #0875e4;
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 4px 12px rgba(22, 133, 248, 0.20);
+}
+
+
+/* =====================================================
+   BUSCA SEM RESULTADO
+===================================================== */
+
+.nenhum-modulo {
+    min-height: 180px;
+
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 15px;
+
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px dashed #ccd9e7;
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.nenhum-modulo > div {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 10px;
+
+    color: #1677f2;
+    background: #e8f2ff;
+
+    border-radius: 50%;
+}
+
+.nenhum-modulo strong {
+    color: #08254c;
+
+    font-size: 13px;
+}
+
+.nenhum-modulo p {
+    margin: 5px 0 0;
+
+    color: #718096;
+
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE
+===================================================== */
+
+@media (max-width: 1250px) {
+
+    .modulos-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .resumo-trilha {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 950px) {
+
+    .trilha-sidebar {
+        width: 185px;
+    }
+
+    .trilha-main {
+        margin-left: 185px;
+
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .modulos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .banner-direita {
+        display: none;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .trilha-sidebar {
+        display: none;
+    }
+
+    .trilha-main {
+        margin-left: 0;
+
+        padding: 0 14px 30px;
+    }
+
+    .trilha-topbar {
+        align-items: flex-start;
+
+        padding: 16px 0;
+    }
+
+    .professor-info,
+    .professor-divisor,
+    .professor-seta {
+        display: none;
+    }
+
+    .trilha-banner {
+        min-height: auto;
+    }
+
+    .banner-conteudo {
+        padding: 18px;
+    }
+
+    .resumo-trilha {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .barra-filtros {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filtro-nivel,
+    .filtro-nivel select,
+    .busca-modulo {
+        width: 100%;
+    }
+
+    .modulos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 470px) {
+
+    .resumo-trilha {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-pagina p {
+        display: none;
+    }
+}
+/* =====================================================
+   AJUSTE DE TIPOGRAFIA DOS CARDS
+===================================================== */
+
+/* Básico / Intermediário / Avançado */
+.nivel-badge {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.numero-modulo {
+    font-size: 15px;
+}
+
+.modulo-titulo {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.modulo-descricao {
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.modulo-objetivo strong {
+    font-size: 15px;
+}
+
+.modulo-objetivo p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Números: 0, 0, 0, 20 */
+.stat-numero {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* PDFs, Textos, Vídeos, Exercícios */
+.stat-label {
+    font-size: 15px;
+}
+
+/* Botão Gerenciar Módulo */
+.btn-gerenciar {
+    font-size: 15px;
+    font-weight: 600;
+}

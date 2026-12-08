@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduLogic | Lógica de Programação</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                <div class="logo-icon">&lt;/&gt;</div>
+
+                <div>
+                    <span>Edu</span><strong>Logic</strong>
+                </div>
+            </a>
+
+            <nav class="menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#trilha">Recursos</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="auth/login.php" class="btn-login">
+                    Entrar
+                </a>
+
+                <a href="auth/login.php" class="btn-primary btn-small">
+                    Cadastrar
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-grid"></div>
+            <div class="hero-glow"></div>
+
+            <div class="container hero-container">
+
+                <!-- LADO ESQUERDO -->
+
+                <div class="hero-content">
+
+                    <div class="tag">
+                        <span>//</span> EDUCAÇÃO QUE TRANSFORMA
+                    </div>
+
+                    <h1>
+                        Aprenda lógica<br>
+                        de forma simples<br>
+                        <span>e prática</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Uma plataforma educacional desenvolvida como
+                        Trabalho de Conclusão de Curso para apoiar o
+                        ensino de lógica de programação em escolas
+                        públicas de ensino médio.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="auth/login.php"
+                            class="btn-primary">
+
+                            Começar agora
+                            <span>→</span>
+
+                        </a>
+
+                        <a
+                            href="#sobre"
+                            class="btn-secondary">
+
+                            Conhecer a plataforma
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-benefits">
+
+                        <div class="benefit">
+
+                            <div class="benefit-icon">🎓</div>
+
+                            <span>
+                                Aprendizado<br>
+                                no seu ritmo
+                            </span>
+
+                        </div>
+
+
+                        <div class="benefit">
+
+                            <div class="benefit-icon">📊</div>
+
+                            <span>
+                                Acompanhamento<br>
+                                de desempenho
+                            </span>
+
+                        </div>
+
+
+                        <div class="benefit">
+
+                            <div class="benefit-icon">💻</div>
+
+                            <span>
+                                Focado no ensino<br>
+                                de lógica
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LADO DIREITO -->
+
+                <div class="code-area">
+
+                    <div class="code-window">
+
+                        <div class="code-header">
+
+                            <div class="window-buttons">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <span class="code-file">
+                                algoritmo.por
+                            </span>
+
+                        </div>
+
+
+                        <div class="code-content">
+
+                            <div class="code-line">
+                                <span class="number">1</span>
+                                <span class="blue">algoritmo</span>
+                                <span class="orange"> "MediaAluno"</span>
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">2</span>
+                                <span class="blue">var</span>
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">3</span>
+                                &nbsp;&nbsp;n1, n2, media:
+                                <span class="purple">real</span>
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">4</span>
+                                <span class="blue">inicio</span>
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">5</span>
+                                &nbsp;&nbsp;
+                                <span class="blue">escreva</span>
+                                (<span class="green">"Digite a primeira nota: "</span>)
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">6</span>
+                                &nbsp;&nbsp;
+                                <span class="blue">leia</span>(n1)
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">7</span>
+                                &nbsp;&nbsp;
+                                <span class="blue">escreva</span>
+                                (<span class="green">"Digite a segunda nota: "</span>)
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">8</span>
+                                &nbsp;&nbsp;
+                                <span class="blue">leia</span>(n2)
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">9</span>
+                                &nbsp;&nbsp;media &lt;- (n1 + n2) / 2
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">10</span>
+                                &nbsp;&nbsp;
+                                <span class="purple">se</span>
+                                (media &gt;= 6)
+                                <span class="purple">entao</span>
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">11</span>
+                                &nbsp;&nbsp;&nbsp;&nbsp;
+                                <span class="blue">escreva</span>
+                                (<span class="green">"Aluno aprovado!"</span>)
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">12</span>
+                                &nbsp;&nbsp;
+                                <span class="purple">senao</span>
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">13</span>
+                                &nbsp;&nbsp;&nbsp;&nbsp;
+                                <span class="blue">escreva</span>
+                                (<span class="orange">"Aluno reprovado!"</span>)
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">14</span>
+                                &nbsp;&nbsp;
+                                <span class="purple">fimse</span>
+                            </div>
+
+                            <div class="code-line">
+                                <span class="number">15</span>
+                                <span class="blue">fimalgoritmo</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-card floating-top">
+
+                        <div class="floating-icon">💡</div>
+
+                        <div>
+                            <span>Pense</span>
+                            <span>Resolva</span>
+                            <span>Pratique</span>
+                            <span>Evolua</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-card floating-bottom">
+
+                        <span>// LÓGICA</span>
+
+                        <strong>
+                            É O PRIMEIRO PASSO<br>
+                            PARA GRANDES IDEIAS
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             TRILHA
+        ====================================================== -->
+
+        <section class="learning-section" id="trilha">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        TRILHAS DE APRENDIZADO
+                    </span>
+
+                    <h2>
+                        Aprenda <span>passo a passo</span>
+                    </h2>
+
+                    <p>
+                        Conteúdos organizados em módulos, do básico ao
+                        avançado, para construir uma base sólida em
+                        lógica de programação.
+                    </p>
+
+                </div>
+
+
+                <div class="learning-grid">
+
+
+                    <div class="learning-card">
+                        <div class="learning-icon">📄</div>
+                        <h3>Algoritmos</h3>
+                        <p>Entenda o conceito e sua aplicação.</p>
+                    </div>
+
+
+                    <div class="learning-card">
+                        <div class="learning-icon">&lt;/&gt;</div>
+                        <h3>Variáveis</h3>
+                        <p>Armazene e manipule dados.</p>
+                    </div>
+
+
+                    <div class="learning-card">
+                        <div class="learning-icon">＋</div>
+                        <h3>Operadores</h3>
+                        <p>Aritméticos, relacionais e lógicos.</p>
+                    </div>
+
+
+                    <div class="learning-card">
+                        <div class="learning-icon">⑂</div>
+                        <h3>Condicionais</h3>
+                        <p>Tome decisões no seu programa.</p>
+                    </div>
+
+
+                    <div class="learning-card">
+                        <div class="learning-icon">↻</div>
+                        <h3>Repetições</h3>
+                        <p>Execute ações várias vezes.</p>
+                    </div>
+
+
+                    <div class="learning-card">
+                        <div class="learning-icon">☷</div>
+                        <h3>Vetores</h3>
+                        <p>Trabalhe com coleções de dados.</p>
+                    </div>
+
+
+                    <div class="learning-card">
+                        <div class="learning-icon">▦</div>
+                        <h3>Matrizes</h3>
+                        <p>Organize dados em duas dimensões.</p>
+                    </div>
+
+
+                    <div class="learning-card">
+                        <div class="learning-icon">ƒ(x)</div>
+                        <h3>Funções</h3>
+                        <p>Organize melhor seus algoritmos.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             RECURSOS
+        ====================================================== -->
+
+        <section class="resources-section" id="sobre">
+
+            <div class="container">
+
+                <div class="resources-box">
+
+                    <div class="section-heading compact">
+
+                        <span class="section-label">
+                            MAIS QUE TEORIA, UMA EXPERIÊNCIA COMPLETA
+                        </span>
+
+                        <h2>
+                            Aprenda, pratique e acompanhe
+                            <span>sua evolução</span>
+                        </h2>
+
+                    </div>
+
+
+                    <div class="resources-grid">
+
+
+                        <div class="resource">
+
+                            <div class="resource-icon">📖</div>
+
+                            <div>
+                                <h3>Módulos Interativos</h3>
+
+                                <p>
+                                    Conteúdo organizado por tópicos
+                                    com explicações claras.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="resource">
+
+                            <div class="resource-icon">⚙</div>
+
+                            <div>
+                                <h3>Correção Automática</h3>
+
+                                <p>
+                                    Pratique e receba feedback
+                                    imediato nas atividades.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="resource">
+
+                            <div class="resource-icon">📊</div>
+
+                            <div>
+                                <h3>Acompanhamento</h3>
+
+                                <p>
+                                    Visualize seu progresso ao
+                                    longo da trilha.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CTA -->
+
+                <div class="cta">
+
+                    <div>
+
+                        <span>PRONTO PARA COMEÇAR?</span>
+
+                        <h2>
+                            Dê o primeiro passo na sua jornada
+                            em lógica de programação.
+                        </h2>
+
+                    </div>
+
+
+                    <div class="cta-buttons">
+
+                        <a
+                            href="auth/login.php"
+                            class="btn-primary">
+
+                            Cadastrar
+
+                        </a>
+
+                        <a
+                            href="auth/login.php"
+                            class="btn-secondary">
+
+                            Entrar →
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <div class="logo">
+                    <div class="logo-icon">&lt;/&gt;</div>
+
+                    <div>
+                        <span>Edu</span><strong>Logic</strong>
+                    </div>
+                </div>
+
+                <p>
+                    Plataforma Educacional de Lógica de Programação<br>
+                    Desenvolvida como Trabalho de Conclusão de Curso
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#sobre">Sobre</a>
+                <a href="#trilha">Recursos</a>
+
+            </div>
+
+
+            <span class="copyright">
+                © 2026 EduLogic
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

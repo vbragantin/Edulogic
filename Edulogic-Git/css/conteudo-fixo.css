@@ -1,0 +1,3008 @@
+/* =========================================================
+   EDULOGIC - PÁGINA DO MÓDULO
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #061a35;
+    --navy-2: #073663;
+    --blue: #1267e8;
+    --blue-light: #2997ff;
+    --green: #08b965;
+    --green-light: #e4f8ef;
+    --cyan: #12dfcf;
+    --orange: #f5a623;
+
+    --text: #071a3d;
+    --text-secondary: #64748b;
+
+    --background: #f2f7fd;
+    --card: #ffffff;
+    --border: #dfe9f5;
+
+    --radius: 18px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.pagina-modulo {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+
+    background:
+        radial-gradient(
+            circle at 80% 5%,
+            rgba(71, 165, 255, 0.10),
+            transparent 30%
+        ),
+        #f2f7fd;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.sidebar-modulo {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 245px;
+    height: 100vh;
+
+    padding: 22px 14px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            #061a35 0%,
+            #073663 100%
+        );
+
+    color: white;
+
+    z-index: 100;
+}
+
+.sidebar-modulo::after {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    left: -115px;
+    bottom: -100px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(48, 143, 255, 0.18);
+
+    background: rgba(28, 103, 184, 0.18);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.sidebar-logo {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0 24px;
+
+    margin-bottom: 35px;
+}
+
+.logo-icone {
+    width: 43px;
+    height: 43px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #08d9c3,
+            #62f4bc
+        );
+
+    color: #05203a;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    box-shadow:
+        0 8px 20px rgba(13, 223, 190, 0.18);
+}
+
+.sidebar-logo span {
+    color: white;
+
+    font-size: 24px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   MENU
+========================================================= */
+
+.sidebar-menu {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.sidebar-menu a {
+    position: relative;
+
+    min-height: 58px;
+
+    padding: 0 25px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 17px;
+
+    border-radius: 10px;
+
+    color: white;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: 0.25s ease;
+}
+
+.sidebar-menu a > span {
+    width: 20px;
+
+    display: flex;
+    justify-content: center;
+
+    color: #d7e9ff;
+
+    font-size: 20px;
+}
+
+.sidebar-menu a:hover {
+    background: rgba(35, 116, 201, 0.20);
+}
+
+.sidebar-menu a.ativo {
+    background: rgba(28, 101, 179, 0.35);
+}
+
+.sidebar-menu a.ativo::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    width: 3px;
+    height: 36px;
+
+    border-radius: 0 4px 4px 0;
+
+    background: var(--cyan);
+}
+
+
+/* =========================================================
+   FRASE SIDEBAR
+========================================================= */
+
+.sidebar-frase {
+    position: relative;
+    z-index: 2;
+
+    margin-top: auto;
+
+    padding: 0 25px 85px;
+}
+
+.linha-decorativa {
+    width: 43px;
+    height: 3px;
+
+    margin-bottom: 22px;
+
+    border-radius: 10px;
+
+    background: var(--cyan);
+}
+
+.sidebar-frase p {
+    color: #c1d2e7;
+
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   ÁREA PRINCIPAL
+========================================================= */
+
+.modulo-main {
+    width: calc(100% - 245px);
+
+    min-height: 100vh;
+
+    margin-left: 245px;
+
+    padding: 18px 30px 50px;
+}
+
+
+/* =========================================================
+   TOPBAR
+========================================================= */
+
+.topbar-modulo {
+    min-height: 62px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.voltar-trilha {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 8px 4px;
+
+    color: #526d8e;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: .2s ease;
+}
+
+.voltar-trilha:hover {
+    color: var(--blue);
+
+    transform: translateX(-3px);
+}
+
+.perfil-aluno {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.avatar-aluno {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: var(--navy);
+
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.perfil-aluno > div:last-child {
+    display: flex;
+    flex-direction: column;
+}
+
+.perfil-aluno strong {
+    font-size: 12px;
+}
+
+.perfil-aluno span {
+    color: #71849e;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   HERO DO MÓDULO
+========================================================= */
+
+.modulo-hero {
+    position: relative;
+
+    min-height: 210px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        310px;
+
+    overflow: hidden;
+
+    margin-bottom: 22px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            115deg,
+            #061d3c 0%,
+            #073457 62%,
+            #075c6c 100%
+        );
+
+    color: white;
+
+    box-shadow:
+        0 14px 35px rgba(4, 39, 73, 0.12);
+}
+
+.modulo-hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 330px;
+    height: 330px;
+
+    right: 90px;
+    top: -220px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(17, 222, 197, 0.06);
+}
+
+.modulo-hero-conteudo {
+    position: relative;
+    z-index: 2;
+
+    padding: 27px 30px;
+}
+
+.modulo-identificacao {
+    display: flex;
+
+    gap: 20px;
+}
+
+.modulo-icone {
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(12, 220, 196, .30),
+            rgba(0, 129, 176, .40)
+        );
+
+    color: #18e3c6;
+
+    font-family: Consolas, monospace;
+
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.modulo-meta {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 6px;
+}
+
+.modulo-meta > span:first-child {
+    color: #13dfc5;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+.badge-nivel {
+    padding: 4px 10px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,.10);
+
+    color: #dceafb;
+
+    font-size: 9px;
+    font-weight: 600;
+
+    text-transform: uppercase;
+}
+
+.badge-nivel.intermediário,
+.badge-nivel.intermediario {
+    color: #d7c7ff;
+
+    background: rgba(137, 93, 255, .15);
+}
+
+.badge-nivel.avançado,
+.badge-nivel.avancado {
+    color: #ffd5b7;
+
+    background: rgba(255, 126, 48, .14);
+}
+
+.modulo-identificacao h1 {
+    margin-bottom: 6px;
+
+    color: white;
+
+    font-size: 25px;
+    line-height: 1.25;
+}
+
+.modulo-identificacao p {
+    max-width: 680px;
+
+    color: #bed0e1;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   PROGRESSO DO MÓDULO
+========================================================= */
+
+.progresso-modulo {
+    margin-top: 25px;
+}
+
+.progresso-label {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 7px;
+
+    color: #dbe8f4;
+
+    font-size: 11px;
+}
+
+.progresso-label strong:last-child {
+    color: #13edaa;
+
+    font-size: 14px;
+}
+
+.progresso-track {
+    width: 100%;
+    height: 11px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,.14);
+}
+
+.progresso-fill {
+    height: 100%;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #12d7cc,
+            #13ec9d
+        );
+
+    transition: width .5s ease;
+}
+
+
+/* =========================================================
+   MENSAGEM HERO
+========================================================= */
+
+.modulo-hero-mensagem {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    border-left:
+        1px solid rgba(255,255,255,.08);
+
+    text-align: center;
+}
+
+.modulo-hero-mensagem::before {
+    content: "";
+
+    position: absolute;
+
+    width: 240px;
+    height: 240px;
+
+    border-radius: 50%;
+
+    background: rgba(17, 222, 197, .05);
+}
+
+.ideia-grande,
+.trofeu-grande {
+    position: relative;
+
+    font-size: 48px;
+}
+
+.modulo-hero-mensagem strong {
+    position: relative;
+
+    color: #18dfc3;
+
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   SEÇÃO DA AULA
+========================================================= */
+
+.secao-aula {
+    margin-bottom: 22px;
+}
+
+.aula-container {
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    background: white;
+
+    box-shadow:
+        0 8px 24px rgba(35, 69, 105, 0.06);
+}
+
+.aula-titulo-linha {
+    min-height: 68px;
+
+    padding: 0 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #e6edf5;
+}
+
+.aula-titulo-linha > div {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.secao-icone {
+    width: 33px;
+    height: 33px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #e8f2ff;
+
+    color: var(--blue);
+
+    font-size: 17px;
+}
+
+.aula-titulo-linha h2 {
+    color: var(--text);
+
+    font-size: 17px;
+}
+
+.contador-etapa {
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    background: #edf5ff;
+
+    color: #3774bc;
+
+    font-size: 10px;
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   CONTEÚDO DA AULA
+========================================================= */
+
+.conteudo-aula {
+    padding: 20px 22px 18px;
+}
+
+.topo-aula {
+    margin-bottom: 14px;
+}
+
+.topo-aula h3 {
+    margin-bottom: 12px;
+
+    color: #173353;
+
+    font-size: 13px;
+}
+
+.barra-progresso {
+    width: 100%;
+    height: 5px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #e8edf3;
+}
+
+#barraEtapa {
+    width: 0;
+    height: 100%;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #1267e8,
+            #2a9bff
+        );
+
+    transition: width .35s ease;
+}
+
+.etapas {
+    min-height: 280px;
+}
+
+
+/* =========================================================
+   CARDS DO CONTEÚDO FIXO
+========================================================= */
+
+.conteudo-fixo {
+    width: 100%;
+    max-width: none;
+
+    margin: 0;
+}
+
+.edu-card {
+    padding: 24px;
+
+    margin: 15px 0;
+
+    border: 1px solid #e2eaf3;
+    border-left: 4px solid var(--blue);
+    border-radius: 13px;
+
+    background: #fff;
+
+    box-shadow:
+        0 5px 16px rgba(29, 62, 98, .05);
+
+    animation: fade .35s ease;
+}
+
+.edu-card h2 {
+    margin-bottom: 13px;
+
+    color: #102b4b;
+
+    font-size: 20px;
+}
+
+.edu-card h3 {
+    color: #173553;
+}
+
+.edu-card p {
+    margin-bottom: 8px;
+
+    color: #536a84;
+
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.edu-card ul,
+.edu-card ol {
+    margin-top: 14px;
+
+    padding-left: 24px;
+}
+
+.edu-card li {
+    margin: 8px 0;
+
+    color: #536a84;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   EXEMPLOS
+========================================================= */
+
+.grid-exemplos {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(190px, 1fr));
+
+    gap: 14px;
+
+    margin-top: 18px;
+}
+
+.mini-card {
+    padding: 18px;
+
+    border: 1px solid #e2eaf3;
+    border-radius: 12px;
+
+    background: #f8fbff;
+
+    text-align: center;
+
+    transition: .25s ease;
+}
+
+.mini-card:hover {
+    transform: translateY(-3px);
+
+    border-color: #bfd5ee;
+
+    box-shadow:
+        0 8px 18px rgba(28, 70, 111, .07);
+}
+
+.mini-card h3 {
+    margin-bottom: 8px;
+
+    color: var(--blue);
+
+    font-size: 15px;
+}
+
+.mini-card p {
+    color: #64778e;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   CAIXAS DE CONTEÚDO
+========================================================= */
+
+.dica,
+.atencao,
+.resumo,
+.desafio {
+    margin-top: 18px;
+
+    padding: 17px 18px;
+
+    border-radius: 11px;
+
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.dica {
+    border-left: 4px solid #f4b400;
+
+    background: #fff8db;
+
+    color: #735d09;
+}
+
+.atencao {
+    border-left: 4px solid #e53935;
+
+    background: #fdecec;
+
+    color: #8d3735;
+}
+
+.resumo {
+    border-left: 4px solid #2196f3;
+
+    background: #eef8ff;
+
+    color: #315f82;
+}
+
+.desafio {
+    border-left: 4px solid #43a047;
+
+    background: #f0fff3;
+
+    color: #397044;
+}
+
+
+/* =========================================================
+   CÓDIGO
+========================================================= */
+
+.codigo {
+    margin: 18px 0;
+
+    padding: 18px;
+
+    overflow-x: auto;
+
+    border-radius: 11px;
+
+    background: #071a2f;
+
+    color: #eaf4ff;
+
+    font-family: Consolas, monospace;
+
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.codigo pre {
+    margin: 0;
+}
+
+
+/* =========================================================
+   FLUXOGRAMA
+========================================================= */
+
+.fluxograma {
+    margin: 28px 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.caixa {
+    padding: 10px 22px;
+
+    border: 2px solid var(--blue);
+    border-radius: 9px;
+
+    background: white;
+
+    color: #173553;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.losango {
+    width: 105px;
+    height: 105px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transform: rotate(45deg);
+
+    border: 2px solid var(--blue);
+
+    background: white;
+}
+
+.losango span {
+    transform: rotate(-45deg);
+
+    color: #173553;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    text-align: center;
+}
+
+.seta {
+    color: var(--blue);
+
+    font-size: 24px;
+}
+
+
+/* =========================================================
+   PERGUNTAS
+========================================================= */
+
+.pergunta {
+    margin-top: 18px;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    background: #f3f7ff;
+}
+
+.pergunta h3 {
+    margin-bottom: 12px;
+
+    color: #173553;
+
+    font-size: 15px;
+}
+
+.pergunta label {
+    display: block;
+
+    margin: 10px 0;
+
+    color: #536a84;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   NAVEGAÇÃO DA AULA
+========================================================= */
+
+.navegacao-aula {
+    margin-top: 20px;
+    padding-top: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-top: 1px solid #e6edf5;
+}
+
+.btn-principal-modulo,
+.btn-secundario {
+    min-height: 39px;
+
+    padding: 0 16px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: .22s ease;
+}
+
+.btn-principal-modulo {
+    border: none;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1267e8,
+            #258bff
+        );
+
+    color: white;
+
+    box-shadow:
+        0 6px 15px rgba(18, 103, 232, .18);
+}
+
+.btn-principal-modulo:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 9px 20px rgba(18, 103, 232, .24);
+}
+
+.btn-secundario {
+    border: 1px solid #d7e2ee;
+
+    background: white;
+
+    color: #526b87;
+}
+
+.btn-secundario:hover {
+    border-color: #aac7e7;
+
+    color: var(--blue);
+}
+
+
+/* =========================================================
+   AVISO ATIVIDADES BLOQUEADAS
+========================================================= */
+
+.aviso-atividades {
+    margin-top: 14px;
+
+    min-height: 75px;
+
+    padding: 15px 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    border: 1px solid #f5df9d;
+    border-radius: 13px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #fff8dc,
+            #fffdf5
+        );
+}
+
+.aviso-icone {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #fff0b8;
+
+    font-size: 18px;
+}
+
+.aviso-atividades strong {
+    color: #8a6500;
+
+    font-size: 12px;
+}
+
+.aviso-atividades p {
+    margin-top: 3px;
+
+    color: #967b35;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   AULA CONCLUÍDA
+========================================================= */
+
+.aula-concluida-card {
+    min-height: 120px;
+
+    padding: 20px 22px;
+
+    display: grid;
+
+    grid-template-columns:
+        auto
+        1fr
+        auto;
+
+    align-items: center;
+
+    gap: 17px;
+
+    border: 1px solid #bdebd6;
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            110deg,
+            #e7f9f1,
+            #f8fffc
+        );
+
+    box-shadow:
+        0 8px 22px rgba(14, 128, 78, .05);
+}
+
+.aula-concluida-icone {
+    width: 49px;
+    height: 49px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #0db763;
+
+    color: white;
+
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.aula-concluida-card .status-label {
+    color: #079957;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.aula-concluida-card h2 {
+    margin: 3px 0;
+
+    color: #0b2b42;
+
+    font-size: 18px;
+}
+
+.aula-concluida-card p {
+    max-width: 650px;
+
+    color: #597287;
+
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   TÍTULOS DAS SEÇÕES
+========================================================= */
+
+.titulo-secao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+}
+
+.titulo-secao h2 {
+    color: #071b3d;
+
+    font-size: 18px;
+}
+
+.titulo-secao p {
+    margin-top: 3px;
+
+    color: #6b7e96;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   CONTEÚDOS EXTRAS
+========================================================= */
+
+.conteudos-extras {
+    margin: 24px 0;
+}
+
+.grid-conteudos {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+.conteudo-extra-card {
+    padding: 18px;
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    background: white;
+
+    box-shadow:
+        0 6px 18px rgba(35, 69, 105, .05);
+}
+
+.conteudo-extra-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 13px;
+}
+
+.conteudo-extra-topo h3 {
+    color: #102b4b;
+
+    font-size: 14px;
+}
+
+.check-concluido {
+    width: 24px;
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #0bb660;
+
+    color: white;
+
+    font-size: 12px;
+}
+
+.texto-extra {
+    color: #596f87;
+
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.conteudo-extra-status {
+    margin-top: 15px;
+}
+
+.video-container {
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    border-radius: 11px;
+
+    background: #000;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+}
+
+
+/* =========================================================
+   ATIVIDADES
+========================================================= */
+
+.secao-atividades {
+    margin-top: 28px;
+
+    padding: 20px;
+
+    border: 1px solid var(--border);
+    border-radius: 17px;
+
+    background: white;
+
+    box-shadow:
+        0 8px 24px rgba(35, 69, 105, .06);
+
+    scroll-margin-top: 20px;
+}
+
+.atividades-header {
+    padding: 0 3px;
+}
+
+.contador-atividades {
+    padding: 7px 12px;
+
+    border-radius: 30px;
+
+    background: #e4f8f1;
+
+    color: #079a57;
+
+    font-size: 10px;
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   GRID DAS ATIVIDADES
+========================================================= */
+
+.grid-atividades {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 14px;
+}
+
+.atividade-card {
+    position: relative;
+
+    min-height: 165px;
+
+    display: grid;
+
+    grid-template-columns:
+        58px
+        1fr;
+
+    overflow: hidden;
+
+    border: 1px solid #dce7f2;
+    border-radius: 13px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff,
+            #fbfdff
+        );
+
+    transition: .25s ease;
+}
+
+.atividade-card:hover {
+    transform: translateY(-2px);
+
+    border-color: #bed3ea;
+
+    box-shadow:
+        0 8px 20px rgba(27, 67, 106, .07);
+}
+
+.atividade-numero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            180deg,
+            #edf5ff,
+            #f6faff
+        );
+
+    color: #1267e8;
+
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.atividade-conteudo {
+    padding: 16px 17px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.atividade-topo {
+    display: flex;
+    justify-content: space-between;
+
+    gap: 12px;
+}
+
+.atividade-etapa-label {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #1267e8;
+
+    font-size: 8px;
+    font-weight: 700;
+
+    letter-spacing: .7px;
+}
+
+.atividade-card h3 {
+    color: #102b4b;
+
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.atividade-card p {
+    margin-top: 6px;
+
+    color: #647990;
+
+    font-size: 10px;
+    line-height: 1.55;
+}
+
+.atividade-status-icone {
+    width: 26px;
+    height: 26px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    font-size: 11px;
+}
+
+.atividade-status-icone.concluida {
+    background: #0bb660;
+
+    color: white;
+}
+
+.atividade-status-icone.disponivel {
+    background: #e5f0ff;
+
+    color: #1267e8;
+}
+
+.atividade-status-icone.bloqueada {
+    background: #edf0f4;
+
+    color: #718095;
+}
+
+.atividade-rodape {
+    margin-top: auto;
+
+    padding-top: 12px;
+}
+
+
+/* =========================================================
+   ESTADOS DAS ATIVIDADES
+========================================================= */
+
+.atividade-concluida {
+    border-color: #bfe8d4;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff,
+            #f8fffb
+        );
+}
+
+.atividade-concluida .atividade-numero {
+    background: #e8f8f0;
+
+    color: #08a85b;
+}
+
+.atividade-bloqueada {
+    opacity: .65;
+
+    background: #f7f9fb;
+}
+
+.atividade-bloqueada:hover {
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   BADGES
+========================================================= */
+
+.badge-concluido,
+.badge-bloqueado {
+    min-height: 30px;
+
+    padding: 0 11px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 7px;
+
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.badge-concluido {
+    background: #e1f7ec;
+
+    color: #079b55;
+}
+
+.badge-bloqueado {
+    background: #e9edf2;
+
+    color: #69798d;
+}
+
+.sem-atividades {
+    padding: 25px;
+
+    border-radius: 10px;
+
+    background: #f6f8fb;
+
+    color: #6c7e94;
+
+    font-size: 12px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   MÓDULO FINALIZADO
+========================================================= */
+
+.modulo-finalizado {
+    margin-top: 18px;
+
+    min-height: 120px;
+
+    padding: 21px 25px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    border: 1px solid #b8ead2;
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            110deg,
+            #e2f8ee,
+            #f5fffa
+        );
+}
+
+.finalizado-icone {
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #0cb45f;
+
+    color: white;
+
+    font-size: 27px;
+}
+
+.modulo-finalizado span {
+    color: #069a55;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.modulo-finalizado h2 {
+    margin: 3px 0;
+
+    color: #0c2c42;
+
+    font-size: 18px;
+}
+
+.modulo-finalizado p {
+    color: #577084;
+
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+.modulo-finalizado strong {
+    display: block;
+
+    margin-top: 8px;
+
+    color: #078c4f;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   NAVEGAÇÃO ENTRE MÓDULOS
+========================================================= */
+
+.navegacao-modulos {
+    margin-top: 22px;
+
+    padding-top: 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-top: 1px solid #dce6f0;
+}
+
+.btn-modulo-anterior,
+.btn-proximo-modulo {
+    min-height: 41px;
+
+    padding: 0 17px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: .22s ease;
+}
+
+.btn-modulo-anterior {
+    border: 1px solid #d5e0ec;
+
+    background: white;
+
+    color: #516b87;
+}
+
+.btn-modulo-anterior:hover {
+    border-color: #aac7e7;
+
+    color: var(--blue);
+}
+
+.btn-proximo-modulo {
+    background:
+        linear-gradient(
+            135deg,
+            #1267e8,
+            #258bff
+        );
+
+    color: white;
+
+    box-shadow:
+        0 6px 15px rgba(18, 103, 232, .17);
+}
+
+.btn-proximo-modulo:hover {
+    transform: translateX(2px);
+
+    box-shadow:
+        0 9px 20px rgba(18, 103, 232, .23);
+}
+
+.proximo-bloqueado {
+    padding: 9px 13px;
+
+    border-radius: 8px;
+
+    background: #edf1f5;
+
+    color: #7b8999;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   ANIMAÇÃO
+========================================================= */
+
+@keyframes fade {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVIDADE
+========================================================= */
+
+@media (max-width: 1150px) {
+
+    .sidebar-modulo {
+        width: 205px;
+    }
+
+    .modulo-main {
+        width: calc(100% - 205px);
+
+        margin-left: 205px;
+    }
+
+    .sidebar-logo {
+        padding-left: 10px;
+    }
+
+    .sidebar-menu a {
+        padding-left: 15px;
+    }
+
+    .modulo-hero {
+        grid-template-columns:
+            minmax(0, 1fr)
+            230px;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .sidebar-modulo {
+        position: relative;
+
+        width: 100%;
+        height: auto;
+
+        padding: 15px;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 15px;
+    }
+
+    .sidebar-menu {
+        flex-direction: row;
+
+        overflow-x: auto;
+    }
+
+    .sidebar-menu a {
+        min-height: 44px;
+
+        white-space: nowrap;
+    }
+
+    .sidebar-frase {
+        display: none;
+    }
+
+    .modulo-main {
+        width: 100%;
+
+        margin-left: 0;
+
+        padding: 20px;
+    }
+
+    .modulo-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .modulo-hero-mensagem {
+        display: none;
+    }
+
+    .grid-atividades,
+    .grid-conteudos {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .perfil-aluno {
+        display: none;
+    }
+
+    .modulo-main {
+        padding: 14px;
+    }
+
+    .modulo-hero-conteudo {
+        padding: 21px;
+    }
+
+    .modulo-identificacao {
+        flex-direction: column;
+    }
+
+    .modulo-identificacao h1 {
+        font-size: 21px;
+    }
+
+    .aula-titulo-linha {
+        padding: 0 15px;
+    }
+
+    .conteudo-aula {
+        padding: 15px;
+    }
+
+    .edu-card {
+        padding: 18px;
+    }
+
+    .edu-card h2 {
+        font-size: 18px;
+    }
+
+    .aula-concluida-card {
+        grid-template-columns: auto 1fr;
+    }
+
+    .aula-concluida-card > .btn-principal-modulo {
+        grid-column: 1 / -1;
+
+        width: 100%;
+    }
+
+    .secao-atividades {
+        padding: 15px;
+    }
+
+    .atividades-header {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 10px;
+    }
+
+    .atividade-card {
+        grid-template-columns: 47px 1fr;
+    }
+
+    .navegacao-modulos {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .navegacao-modulos > div,
+    .btn-modulo-anterior,
+    .btn-proximo-modulo {
+        width: 100%;
+    }
+
+}
+/* =========================================================
+   EDULOGIC — MODO AULA
+   ========================================================= */
+
+/* ---------- Card de entrada ---------- */
+
+.entrada-aula {
+    background: #ffffff;
+    border: 1px solid #dce6f1;
+    border-radius: 18px;
+    padding: 28px 30px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin: 25px 0;
+    box-shadow: 0 8px 24px rgba(15, 45, 80, 0.06);
+}
+
+.entrada-aula-icone {
+    width: 62px;
+    height: 62px;
+    min-width: 62px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf3ff;
+    font-size: 28px;
+}
+
+.entrada-aula-info {
+    flex: 1;
+}
+
+.entrada-aula-label {
+    display: block;
+    color: #1677ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.entrada-aula-info h2 {
+    margin: 0 0 5px;
+    color: #09234a;
+    font-size: 22px;
+}
+
+.entrada-aula-info p {
+    margin: 0;
+    color: #6c7e96;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.botao-iniciar-aula {
+    border: 0;
+    background: #1677ff;
+    color: #fff;
+    padding: 14px 22px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s ease;
+    white-space: nowrap;
+}
+
+.botao-iniciar-aula:hover {
+    background: #0868e8;
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   AMBIENTE DA AULA
+   ========================================================= */
+
+.modo-aula {
+    display: none;
+}
+
+.modo-aula.ativo {
+    display: block;
+
+    position: fixed;
+    inset: 0;
+
+    z-index: 9999;
+
+    background: #f8faf7;
+
+    overflow: hidden;
+}
+
+body.aula-aberta {
+    overflow: hidden;
+}
+
+
+/* ---------- Estrutura ---------- */
+
+.aula-layout {
+    width: 100%;
+    height: 100vh;
+
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+
+    background: #f8faf7;
+}
+
+
+/* =========================================================
+   SIDEBAR DA AULA
+   ========================================================= */
+
+.aula-sidebar {
+    height: 100vh;
+
+    background: #f2f5f0;
+    border-right: 1px solid #dfe6df;
+
+    padding: 30px 22px;
+
+    overflow-y: auto;
+}
+
+.voltar-modulo {
+    border: none;
+    background: transparent;
+
+    color: #536b63;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    padding: 5px 0;
+
+    margin-bottom: 35px;
+}
+
+.voltar-modulo:hover {
+    color: #0b684b;
+}
+
+.aula-modulo-info span {
+    display: block;
+
+    color: #1677ff;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+
+    margin-bottom: 8px;
+}
+
+.aula-modulo-info h2 {
+    color: #10251e;
+
+    font-size: 21px;
+    line-height: 1.3;
+
+    margin: 0 0 8px;
+}
+
+.aula-modulo-info p {
+    color: #829088;
+
+    font-size: 13px;
+
+    margin: 0;
+}
+
+
+/* ---------- Progresso sidebar ---------- */
+
+.aula-progresso-lateral {
+    width: 100%;
+    height: 4px;
+
+    background: #dce4dd;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    margin: 25px 0;
+}
+
+#barraLateralAula {
+    width: 0%;
+    height: 100%;
+
+    background: #0f7657;
+
+    border-radius: inherit;
+
+    transition: width .3s ease;
+}
+
+
+/* ---------- Lista das aulas ---------- */
+
+.lista-etapas-aula {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.item-etapa-aula {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px;
+
+    border-radius: 11px;
+
+    color: #53635c;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+
+    box-sizing: border-box;
+}
+
+.item-etapa-aula:hover {
+    background: #ffffff;
+}
+
+.item-etapa-aula.ativa {
+    background: #ffffff;
+
+    color: #10251e;
+
+    box-shadow: 0 5px 16px rgba(0, 0, 0, .05);
+}
+
+.numero-etapa-menu {
+    width: 28px;
+    height: 28px;
+
+    min-width: 28px;
+
+    border: 1px solid #cbd6cf;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.item-etapa-aula.ativa .numero-etapa-menu {
+    border-color: #1677ff;
+    color: #1677ff;
+}
+
+.item-etapa-aula.concluida .numero-etapa-menu {
+    background: #0c7253;
+    border-color: #0c7253;
+
+    color: #fff;
+}
+
+.texto-etapa-menu {
+    min-width: 0;
+}
+
+.texto-etapa-menu strong {
+    display: block;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.texto-etapa-menu small {
+    display: block;
+
+    color: #95a099;
+
+    font-size: 11px;
+
+    margin-top: 2px;
+}
+
+
+/* =========================================================
+   ÁREA PRINCIPAL
+   ========================================================= */
+
+.aula-principal {
+    min-width: 0;
+    height: 100vh;
+
+    background: #fbfcfa;
+
+    overflow-y: auto;
+}
+
+
+/* ---------- Topbar ---------- */
+
+.aula-topbar {
+    height: 72px;
+
+    background: rgba(255, 255, 255, .96);
+
+    border-bottom: 1px solid #e1e8e3;
+
+    padding: 0 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 20;
+}
+
+.aula-breadcrumb {
+    color: #7c8c84;
+
+    font-size: 13px;
+}
+
+.aula-progresso-topo {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #687971;
+
+    font-size: 12px;
+}
+
+.aula-progresso-mini {
+    width: 120px;
+    height: 5px;
+
+    background: #e2e8e3;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+#barraTopoAula {
+    width: 0%;
+    height: 100%;
+
+    background: #1677ff;
+
+    border-radius: inherit;
+
+    transition: width .3s ease;
+}
+
+#porcentagemAula {
+    color: #1f3b31;
+    min-width: 35px;
+}
+
+
+/* =========================================================
+   CONTEÚDO DIDÁTICO
+   ========================================================= */
+
+.aula-conteudo {
+    width: min(900px, calc(100% - 80px));
+
+    margin: 0 auto;
+
+    padding: 55px 0 40px;
+}
+
+.aula-conteudo .topo-aula {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+.aula-label {
+    display: block;
+
+    color: #1677ff;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 8px;
+}
+
+.aula-conteudo .topo-aula h2 {
+    margin: 0;
+
+    color: #10251e;
+
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+#contadorEtapa {
+    background: #edf5ff;
+
+    color: #1677ff;
+
+    padding: 8px 13px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   CARDS DO CONTEÚDO
+   ========================================================= */
+
+.modo-aula .etapas {
+    width: 100%;
+}
+
+.modo-aula .etapa {
+    width: 100%;
+}
+
+.modo-aula .edu-card {
+    width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+    border-radius: 0;
+
+    box-shadow: none;
+
+    animation: fadeAula .3s ease;
+}
+
+.modo-aula .edu-card h2 {
+    color: #10251e;
+
+    font-size: 28px;
+
+    margin: 0 0 22px;
+
+    line-height: 1.3;
+}
+
+.modo-aula .edu-card h3 {
+    color: #10251e;
+
+    font-size: 21px;
+
+    margin-top: 35px;
+    margin-bottom: 12px;
+}
+
+.modo-aula .edu-card p {
+    color: #52655d;
+
+    font-size: 16px;
+    line-height: 1.85;
+
+    margin: 12px 0;
+}
+
+.modo-aula .edu-card li {
+    color: #52655d;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin: 10px 0;
+}
+
+
+/* ---------- Dicas ---------- */
+
+.modo-aula .dica {
+    background: #edf7ef;
+
+    border: 1px solid #d1e5d5;
+    border-left: 4px solid #0c7253;
+
+    border-radius: 14px;
+
+    padding: 20px 22px;
+
+    margin: 28px 0;
+
+    color: #36564a;
+}
+
+
+/* ---------- Resumos ---------- */
+
+.modo-aula .resumo {
+    background: #eef6ff;
+
+    border: 1px solid #d7e8fb;
+    border-left: 4px solid #1677ff;
+
+    border-radius: 14px;
+
+    padding: 20px 22px;
+
+    margin: 28px 0;
+}
+
+
+/* ---------- Atenção ---------- */
+
+.modo-aula .atencao {
+    background: #fff5f2;
+
+    border: 1px solid #f4d8d0;
+    border-left: 4px solid #e85d3f;
+
+    border-radius: 14px;
+
+    padding: 20px 22px;
+
+    margin: 28px 0;
+}
+
+
+/* ---------- Código ---------- */
+
+.modo-aula .codigo {
+    background: #11281f;
+
+    color: #e9fff5;
+
+    border-radius: 16px;
+
+    padding: 25px;
+
+    margin: 28px 0;
+
+    box-shadow: 0 14px 30px rgba(17, 40, 31, .12);
+}
+
+
+/* =========================================================
+   NAVEGAÇÃO
+   ========================================================= */
+
+.modo-aula .navegacao-aula {
+    border-top: 1px solid #dfe7e1;
+
+    margin-top: 45px;
+    padding-top: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.botao-aula-secundario,
+.botao-aula-principal {
+    border-radius: 10px;
+
+    padding: 13px 20px;
+
+    font-family: inherit;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.botao-aula-secundario {
+    background: transparent;
+
+    border: 1px solid #d4ded7;
+
+    color: #53685f;
+}
+
+.botao-aula-secundario:hover {
+    background: #f0f4f1;
+}
+
+.botao-aula-principal {
+    border: none;
+
+    background: #0b684b;
+
+    color: #fff;
+
+    box-shadow: 0 5px 15px rgba(11, 104, 75, .18);
+}
+
+.botao-aula-principal:hover {
+    background: #07583f;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   ANIMAÇÃO
+   ========================================================= */
+
+@keyframes fadeAula {
+
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVO
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .aula-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .aula-sidebar {
+        display: none;
+    }
+
+    .aula-topbar {
+        padding: 0 20px;
+    }
+
+    .aula-conteudo {
+        width: calc(100% - 40px);
+
+        padding-top: 35px;
+    }
+
+    .aula-conteudo .topo-aula h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .entrada-aula {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .botao-iniciar-aula {
+        width: 100%;
+    }
+
+    .aula-progresso-topo > span {
+        display: none;
+    }
+
+    .aula-progresso-mini {
+        width: 75px;
+    }
+
+    .aula-conteudo .topo-aula {
+        flex-direction: column;
+    }
+
+}
+/* =========================================
+   MODO AULA — NAVEGAÇÃO LATERAL DAS ETAPAS
+========================================= */
+
+.lista-etapas-aula {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 18px;
+    padding: 0 12px 30px 0;
+}
+
+/* Cada etapa */
+.item-etapa-aula {
+    width: 100%;
+    min-height: 52px;
+
+    display: grid;
+    grid-template-columns: 32px 1fr 18px;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 10px;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    background: transparent;
+
+    color: #52645d;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    text-align: left;
+
+    cursor: default;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+/* Número */
+.numero-item-etapa {
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #cfd8d3;
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    color: #687970;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    flex-shrink: 0;
+}
+
+/* Título */
+.texto-item-etapa {
+    line-height: 1.35;
+    font-weight: 500;
+}
+
+/* Seta/status */
+.status-item-etapa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   ETAPA ATUAL
+========================================= */
+
+.item-etapa-aula.ativa {
+    background: #ffffff;
+    border-color: #e0e7e3;
+
+    color: #10271d;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 16px rgba(16, 39, 29, 0.08);
+}
+
+.item-etapa-aula.ativa .numero-item-etapa {
+    border: 2px solid #0d7a55;
+
+    color: #0d7a55;
+
+    background: #ffffff;
+}
+
+.item-etapa-aula.ativa .texto-item-etapa {
+    font-weight: 600;
+}
+
+.item-etapa-aula.ativa .status-item-etapa {
+    color: #0d7a55;
+}
+
+
+/* =========================================
+   ETAPAS CONCLUÍDAS
+========================================= */
+
+.item-etapa-aula.concluida {
+    cursor: pointer;
+
+    color: #334b41;
+}
+
+.item-etapa-aula.concluida:hover {
+    background: #edf5f0;
+}
+
+.item-etapa-aula.concluida .numero-item-etapa {
+    background: #0d7a55;
+
+    border-color: #0d7a55;
+
+    color: #ffffff;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   ETAPAS FUTURAS
+========================================= */
+
+.item-etapa-aula.bloqueada {
+    opacity: 0.72;
+
+    cursor: default;
+}
+
+.item-etapa-aula.bloqueada:hover {
+    background: transparent;
+}
+
+
+/* =========================================
+   HOVER DA ETAPA ATUAL
+========================================= */
+
+.item-etapa-aula.ativa:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 18px rgba(16, 39, 29, 0.11);
+}
+
+
+/* =========================================
+   ACESSIBILIDADE
+========================================= */
+
+.item-etapa-aula:focus-visible {
+    outline: 3px solid rgba(13, 122, 85, 0.22);
+    outline-offset: 2px;
+}
+
+
+/* =========================================
+   SCROLL DA SIDEBAR
+========================================= */
+
+.modo-aula-sidebar {
+    overflow-y: auto;
+
+    scrollbar-width: thin;
+    scrollbar-color: #cbd6d0 transparent;
+}
+
+.modo-aula-sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.modo-aula-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.modo-aula-sidebar::-webkit-scrollbar-thumb {
+    background: #cbd6d0;
+    border-radius: 20px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .lista-etapas-aula {
+        display: none;
+    }
+
+}
+/* =====================================================
+   AULA — NAVEGAÇÃO SEMPRE FIXA NA PARTE INFERIOR
+===================================================== */
+
+.aula-principal {
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Topo permanece com altura própria */
+.aula-topbar {
+    flex-shrink: 0;
+}
+
+
+/* Área abaixo do cabeçalho */
+.aula-conteudo {
+    flex: 1;
+    min-height: 0;
+
+    width: min(1000px, calc(100% - 70px));
+    margin: 0 auto;
+
+    padding: 35px 0 0;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+
+/* Título da aula não se movimenta */
+.aula-conteudo .topo-aula {
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   SOMENTE O CONTEÚDO DA ETAPA PODE ROLAR
+===================================================== */
+
+.aula-conteudo .etapas {
+    flex: 1;
+    min-height: 0;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding-right: 15px;
+    padding-bottom: 25px;
+
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}
+
+
+.aula-conteudo .etapas::-webkit-scrollbar {
+    width: 6px;
+}
+
+
+.aula-conteudo .etapas::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+.aula-conteudo .etapas::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 20px;
+}
+
+
+/* =====================================================
+   RODAPÉ FIXO
+===================================================== */
+
+.aula-conteudo .navegacao-aula {
+    flex-shrink: 0;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 18px 0 22px;
+
+    border-top: 1px solid #e2e8f0;
+
+    background: #fbfcfa;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 10;
+}

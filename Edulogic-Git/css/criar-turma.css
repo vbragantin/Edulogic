@@ -1,0 +1,982 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f4f7fb;
+    color: #082c50;
+}
+
+
+/* =========================================
+   LAYOUT
+========================================= */
+
+.layout-professor {
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar-criar-turma {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 230px;
+    height: 100vh;
+
+    background: linear-gradient(
+        180deg,
+        #062b4a 0%,
+        #083c63 100%
+    );
+
+    padding: 25px 15px 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 100;
+}
+
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 10px;
+    margin-bottom: 45px;
+}
+
+
+.logo-icone {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 10px;
+
+    background: #25d6c8;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+.logo-area h2 {
+    margin: 0;
+
+    color: white;
+
+    font-size: 21px;
+    line-height: 1.1;
+}
+
+
+.logo-area span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #9bc4d7;
+
+    font-size: 9px;
+}
+
+
+/* MENU */
+
+.menu-professor {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.menu-professor a {
+    position: relative;
+
+    min-height: 48px;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 0 15px;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: .2s;
+}
+
+
+.menu-professor a i {
+    width: 18px;
+    text-align: center;
+
+    font-size: 14px;
+}
+
+
+.menu-professor a:hover {
+    background: rgba(255, 255, 255, .08);
+}
+
+
+.menu-professor a.active {
+    background: #237dde;
+}
+
+
+.menu-professor a.active::before {
+    content: "";
+
+    position: absolute;
+
+    left: -15px;
+    top: 11px;
+
+    width: 3px;
+    height: 27px;
+
+    background: #24d7ca;
+
+    border-radius: 0 5px 5px 0;
+}
+
+
+/* RODAPÉ */
+
+.sidebar-rodape {
+    margin-top: auto;
+}
+
+
+.sidebar-rodape .sair {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 12px 15px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 8px;
+}
+
+
+.sidebar-rodape .sair:hover {
+    background: rgba(255, 255, 255, .08);
+}
+
+
+.frase-sidebar {
+    margin-top: 20px;
+
+    padding: 18px 10px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, .12);
+}
+
+
+.linha-frase {
+    width: 35px;
+    height: 3px;
+
+    margin-bottom: 14px;
+
+    background: #24d7ca;
+
+    border-radius: 10px;
+}
+
+
+.frase-sidebar p {
+    margin: 0;
+
+    color: #91bfd1;
+
+    font-size: 9px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+.main-criar-turma {
+    margin-left: 230px;
+
+    min-height: 100vh;
+
+    padding: 15px 28px 45px;
+}
+
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.topbar-criar-turma {
+    min-height: 88px;
+
+    padding: 18px 25px;
+
+    background: white;
+
+    border: 1px solid #e3eaf2;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    box-shadow: 0 4px 15px rgba(14, 45, 77, .03);
+}
+
+
+.titulo-pagina {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+
+.titulo-icone {
+    width: 43px;
+    height: 43px;
+
+    border-radius: 10px;
+
+    background: #eaf4ff;
+    color: #2388f2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+}
+
+
+.titulo-pagina h1 {
+    margin: 0;
+
+    color: #082c50;
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+
+.titulo-pagina p {
+    margin: 4px 0 0;
+
+    color: #7a8ba1;
+
+    font-size: 11px;
+}
+
+
+/* PROFESSOR */
+
+.professor-area {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+
+.notificacao {
+    position: relative;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #163d61;
+
+    font-size: 17px;
+}
+
+
+.notificacao span {
+    position: absolute;
+
+    top: 7px;
+    right: 7px;
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #ef4444;
+}
+
+
+.avatar-professor {
+    width: 39px;
+    height: 39px;
+
+    border-radius: 50%;
+
+    background: #1673df;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+.professor-info {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.professor-info strong {
+    color: #082c50;
+
+    font-size: 11px;
+}
+
+
+.professor-info span {
+    color: #8a9aab;
+
+    font-size: 9px;
+}
+
+
+/* =========================================
+   VOLTAR
+========================================= */
+
+.area-voltar {
+    max-width: 1220px;
+
+    margin: 20px auto;
+}
+
+
+.btn-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    background: white;
+
+    border: 1px solid #dce5ef;
+    border-radius: 9px;
+
+    color: #2675c9;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: .2s;
+}
+
+
+.btn-voltar:hover {
+    background: #f7faff;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   CONTEÚDO
+========================================= */
+
+.conteudo-criar-turma {
+    max-width: 1220px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1.55fr) minmax(320px, .9fr);
+
+    gap: 20px;
+
+    align-items: start;
+}
+
+
+/* =========================================
+   FORMULÁRIO
+========================================= */
+
+.card-formulario {
+    background: white;
+
+    border: 1px solid #e1e9f2;
+    border-radius: 16px;
+
+    padding: 30px;
+
+    box-shadow: 0 5px 18px rgba(18, 55, 88, .04);
+}
+
+
+.cabecalho-formulario {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    margin-bottom: 35px;
+}
+
+
+.icone-formulario {
+    width: 62px;
+    height: 62px;
+
+    flex-shrink: 0;
+
+    border-radius: 13px;
+
+    background: #e7f2ff;
+    color: #237ee4;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+}
+
+
+.cabecalho-formulario h2 {
+    margin: 0;
+
+    color: #082c50;
+
+    font-size: 22px;
+}
+
+
+.cabecalho-formulario p {
+    margin: 5px 0 0;
+
+    color: #718399;
+
+    font-size: 12px;
+}
+
+
+/* CAMPO */
+
+.campo-formulario {
+    margin-bottom: 25px;
+}
+
+
+.campo-formulario label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: #0b3155;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+.campo-formulario label span {
+    color: #ef4444;
+}
+
+
+.campo-formulario input {
+    width: 100%;
+    height: 49px;
+
+    padding: 0 16px;
+
+    background: #fbfcfe;
+
+    border: 1px solid #cfdae6;
+    border-radius: 9px;
+
+    outline: none;
+
+    color: #163b5e;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+
+    transition: .2s;
+}
+
+
+.campo-formulario input::placeholder {
+    color: #9aa8b8;
+}
+
+
+.campo-formulario input:focus {
+    background: white;
+
+    border-color: #2388f2;
+
+    box-shadow: 0 0 0 3px rgba(35, 136, 242, .08);
+}
+
+
+/* =========================================
+   AVISO
+========================================= */
+
+.aviso-codigo {
+    display: flex;
+    gap: 15px;
+
+    padding: 20px;
+
+    background: #edf6ff;
+
+    border-radius: 11px;
+}
+
+
+.aviso-icone {
+    width: 31px;
+    height: 31px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #267ee4;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+}
+
+
+.aviso-codigo strong {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #1464bd;
+
+    font-size: 12px;
+}
+
+
+.aviso-codigo p {
+    max-width: 600px;
+
+    margin: 0;
+
+    color: #657b92;
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   AÇÕES
+========================================= */
+
+.acoes-formulario {
+    margin-top: 30px;
+    padding-top: 22px;
+
+    border-top: 1px solid #e2e9f0;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 12px;
+}
+
+
+.btn-cancelar,
+.btn-criar {
+    min-height: 43px;
+
+    padding: 0 22px;
+
+    border-radius: 9px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+
+.btn-cancelar {
+    background: white;
+
+    border: 1px solid #d4deea;
+
+    color: #60758b;
+}
+
+
+.btn-cancelar:hover {
+    background: #f7f9fc;
+}
+
+
+.btn-criar {
+    border: none;
+
+    background: #1678e8;
+    color: white;
+
+    box-shadow: 0 4px 12px rgba(22, 120, 232, .18);
+}
+
+
+.btn-criar:hover {
+    background: #096ad6;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   COMO FUNCIONA
+========================================= */
+
+.card-como-funciona {
+    background: linear-gradient(
+        180deg,
+        #f6fbff 0%,
+        #eef7ff 100%
+    );
+
+    border: 1px solid #d8e8f8;
+    border-radius: 16px;
+
+    padding: 28px;
+
+    box-shadow: 0 5px 18px rgba(18, 55, 88, .03);
+}
+
+
+.cabecalho-como {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    margin-bottom: 28px;
+}
+
+
+.icone-como {
+    width: 51px;
+    height: 51px;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+
+    background: #dcebff;
+    color: #237fe5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+}
+
+
+.cabecalho-como h2 {
+    margin: 0;
+
+    color: #082c50;
+
+    font-size: 19px;
+}
+
+
+.cabecalho-como p {
+    margin: 3px 0 0;
+
+    color: #718399;
+
+    font-size: 11px;
+}
+
+
+/* PASSOS */
+
+.passos {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.passo {
+    display: grid;
+
+    grid-template-columns: 38px 1fr;
+
+    gap: 14px;
+}
+
+
+.passo-linha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.passo-numero {
+    width: 32px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #1978e5;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+.passo-numero.claro {
+    background: #d8eaff;
+
+    border: 1px solid #acd0f8;
+
+    color: #1671d5;
+}
+
+
+.linha-vertical {
+    width: 1px;
+    min-height: 45px;
+    flex: 1;
+
+    margin: 5px 0;
+
+    background: #c8def4;
+}
+
+
+.passo-conteudo {
+    padding-bottom: 20px;
+}
+
+
+.passo-conteudo h3 {
+    margin: 2px 0 4px;
+
+    color: #082c50;
+
+    font-size: 13px;
+}
+
+
+.passo-conteudo p {
+    margin: 0;
+
+    color: #667b91;
+
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+
+.passo.ultimo .passo-conteudo {
+    padding-bottom: 5px;
+}
+
+
+/* MENSAGEM FINAL */
+
+.mensagem-final {
+    margin-top: 20px;
+    padding-top: 20px;
+
+    border-top: 1px solid #cfe1f2;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+
+.mensagem-final > i {
+    color: #388dea;
+
+    font-size: 23px;
+}
+
+
+.mensagem-final div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+
+.mensagem-final span {
+    color: #2871c0;
+
+    font-size: 11px;
+}
+
+
+.mensagem-final strong {
+    color: #1262bb;
+
+    font-size: 11px;
+}
+
+
+/* =========================================
+   RESPONSIVO
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .conteudo-criar-turma {
+        grid-template-columns: 1fr;
+    }
+
+    .card-como-funciona {
+        max-width: none;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .sidebar-criar-turma {
+        width: 75px;
+    }
+
+    .logo-area > div:last-child,
+    .menu-professor span,
+    .sidebar-rodape span,
+    .frase-sidebar {
+        display: none;
+    }
+
+    .logo-area {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .menu-professor a {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .main-criar-turma {
+        margin-left: 75px;
+        padding: 12px;
+    }
+
+    .professor-info {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .topbar-criar-turma {
+        padding: 15px;
+    }
+
+    .titulo-pagina p {
+        display: none;
+    }
+
+    .titulo-pagina h1 {
+        font-size: 17px;
+    }
+
+    .card-formulario,
+    .card-como-funciona {
+        padding: 20px;
+    }
+
+    .cabecalho-formulario {
+        align-items: flex-start;
+    }
+
+    .acoes-formulario {
+        flex-direction: column-reverse;
+    }
+
+    .btn-cancelar,
+    .btn-criar {
+        width: 100%;
+    }
+
+}

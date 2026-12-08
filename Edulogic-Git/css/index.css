@@ -1,0 +1,727 @@
+/* ==========================================================
+   EDULOGIC - LANDING PAGE
+========================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #050a12;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1180px, calc(100% - 48px));
+    margin: auto;
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.header {
+    height: 76px;
+    background: rgba(5, 10, 18, 0.94);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.13);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(14px);
+}
+
+.header-container {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.logo-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #00d4ff, #1688ff);
+    color: #04111f;
+    font-size: 13px;
+    font-weight: 800;
+    box-shadow: 0 0 24px rgba(0, 174, 255, 0.25);
+}
+
+.logo strong {
+    color: #1ea7ff;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 42px;
+}
+
+.menu a {
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-login {
+    padding: 10px 20px;
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.btn-login:hover {
+    color: white;
+}
+
+
+/* ==========================================================
+   BOTÕES
+========================================================== */
+
+.btn-primary,
+.btn-secondary {
+    min-height: 50px;
+    padding: 0 25px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.btn-primary {
+    color: #03111d;
+    background: linear-gradient(135deg, #00d4ff, #1688ff);
+    box-shadow: 0 10px 30px rgba(0, 157, 255, 0.22);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 38px rgba(0, 157, 255, 0.32);
+}
+
+.btn-secondary {
+    border: 1px solid #1d78ad;
+    color: #e2e8f0;
+    background: rgba(7, 18, 30, 0.7);
+}
+
+.btn-secondary:hover {
+    border-color: #38bdf8;
+    background: rgba(14, 45, 67, 0.8);
+}
+
+.btn-small {
+    min-height: 42px;
+    padding: 0 22px;
+}
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.hero {
+    min-height: 650px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.hero-grid {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(rgba(30, 167, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(30, 167, 255, 0.045) 1px, transparent 1px);
+
+    background-size: 48px 48px;
+    mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+.hero-glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    left: 40%;
+    top: -200px;
+    border-radius: 50%;
+    background: rgba(0, 153, 255, 0.08);
+    filter: blur(110px);
+}
+
+.hero-container {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.tag {
+    display: inline-flex;
+    gap: 8px;
+    padding: 7px 13px;
+    border-radius: 30px;
+    border: 1px solid rgba(0, 174, 255, 0.45);
+    background: rgba(0, 136, 255, 0.1);
+    color: #38bdf8;
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.tag span {
+    color: #00e5ff;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 5vw, 66px);
+    line-height: 1.06;
+    letter-spacing: -2.4px;
+    margin-bottom: 23px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #00d4ff, #1688ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    color: #94a3b8;
+    font-size: 16px;
+    max-width: 570px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 36px;
+}
+
+.hero-benefits {
+    display: flex;
+    gap: 34px;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #cbd5e1;
+    font-size: 12px;
+}
+
+.benefit-icon {
+    font-size: 21px;
+}
+
+
+/* ==========================================================
+   CODE WINDOW
+========================================================== */
+
+.code-area {
+    position: relative;
+}
+
+.code-window {
+    background: #08111e;
+    border: 1px solid rgba(30, 167, 255, 0.35);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.45),
+        0 0 50px rgba(0, 136, 255, 0.08);
+}
+
+.code-header {
+    height: 48px;
+    background: #0c1726;
+    border-bottom: 1px solid #1e293b;
+    display: flex;
+    align-items: center;
+    padding: 0 17px;
+    gap: 18px;
+}
+
+.window-buttons {
+    display: flex;
+    gap: 7px;
+}
+
+.window-buttons span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.window-buttons span:nth-child(1) {
+    background: #ff5f57;
+}
+
+.window-buttons span:nth-child(2) {
+    background: #febc2e;
+}
+
+.window-buttons span:nth-child(3) {
+    background: #28c840;
+}
+
+.code-file {
+    color: #64748b;
+    font-family: monospace;
+}
+
+.code-content {
+    padding: 20px 22px 24px;
+    min-height: 365px;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+    line-height: 1.75;
+    overflow: hidden;
+}
+
+.code-line {
+    white-space: nowrap;
+}
+
+.number {
+    color: #334155;
+    width: 28px;
+    display: inline-block;
+    text-align: right;
+    margin-right: 20px;
+}
+
+.blue {
+    color: #38bdf8;
+}
+
+.green {
+    color: #7ee787;
+}
+
+.purple {
+    color: #d580ff;
+}
+
+.orange {
+    color: #ff9d76;
+}
+
+.floating-card {
+    position: absolute;
+    background: rgba(5, 19, 34, 0.94);
+    border: 1px solid rgba(0, 174, 255, 0.65);
+    border-radius: 12px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+}
+
+.floating-top {
+    right: -45px;
+    top: 60px;
+    padding: 16px 20px;
+    display: flex;
+    gap: 14px;
+    min-width: 150px;
+}
+
+.floating-top div:last-child {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+}
+
+.floating-icon {
+    font-size: 25px;
+}
+
+.floating-bottom {
+    right: -20px;
+    bottom: 30px;
+    padding: 16px 19px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #22d3ee;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================================
+   APRENDIZADO
+========================================================== */
+
+.learning-section {
+    padding: 75px 0 65px;
+    background: #06101b;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-label {
+    display: block;
+    color: #38bdf8;
+    letter-spacing: 1.8px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.section-heading h2 {
+    font-size: 31px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.section-heading h2 span {
+    color: #1ea7ff;
+}
+
+.section-heading p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 12px;
+}
+
+.learning-card {
+    min-height: 150px;
+    padding: 22px 17px;
+    border: 1px solid rgba(78, 129, 168, 0.28);
+    background: linear-gradient(
+        145deg,
+        rgba(10, 27, 44, 0.9),
+        rgba(6, 16, 28, 0.9)
+    );
+    border-radius: 12px;
+    transition: 0.25s;
+}
+
+.learning-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(56, 189, 248, 0.7);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.learning-icon {
+    font-size: 25px;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.learning-card h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.learning-card p {
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+
+/* ==========================================================
+   RECURSOS
+========================================================== */
+
+.resources-section {
+    padding: 0 0 30px;
+    background: #06101b;
+}
+
+.resources-box {
+    border: 1px solid rgba(30, 167, 255, 0.35);
+    border-radius: 16px;
+    background: #071421;
+    padding: 32px 45px;
+}
+
+.section-heading.compact {
+    margin-bottom: 27px;
+}
+
+.section-heading.compact h2 {
+    font-size: 24px;
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.resource {
+    display: flex;
+    gap: 17px;
+    padding: 10px 28px;
+}
+
+.resource:not(:last-child) {
+    border-right: 1px solid #1e293b;
+}
+
+.resource-icon {
+    font-size: 29px;
+}
+
+.resource h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.resource p {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+
+/* ==========================================================
+   CTA
+========================================================== */
+
+.cta {
+    margin-top: 15px;
+    border-radius: 14px;
+    border: 1px solid rgba(45, 112, 255, 0.8);
+    background:
+        radial-gradient(circle at 100% 50%, rgba(0, 132, 255, 0.32), transparent 35%),
+        linear-gradient(90deg, #111a54, #05265d);
+    padding: 25px 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.cta > div:first-child > span {
+    color: #60a5fa;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    font-weight: 600;
+}
+
+.cta h2 {
+    font-size: 20px;
+    margin-top: 4px;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+footer {
+    background: #050a12;
+    border-top: 1px solid rgba(148, 163, 184, 0.13);
+    padding: 24px 0;
+}
+
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.footer-brand p {
+    color: #64748b;
+    font-size: 9px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.footer-links a:hover {
+    color: #38bdf8;
+}
+
+.copyright {
+    color: #64748b;
+    font-size: 10px;
+}
+
+
+/* ==========================================================
+   RESPONSIVO
+========================================================== */
+
+@media (max-width: 1100px) {
+
+    .learning-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .floating-card {
+        display: none;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .menu {
+        display: none;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        padding: 70px 0;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .hero-benefits {
+        justify-content: center;
+    }
+
+    .resources-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resource:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid #1e293b;
+    }
+
+    .cta {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-container,
+    .footer-brand {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        width: min(100% - 30px, 1180px);
+    }
+
+    .header {
+        height: 68px;
+    }
+
+    .header-actions .btn-login {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-benefits {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .code-area {
+        display: none;
+    }
+
+    .learning-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .resources-box {
+        padding: 28px 18px;
+    }
+
+    .cta-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+
+}

@@ -1,0 +1,1053 @@
+/* =========================================
+   BASE
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f7fb;
+    font-family: "Poppins", sans-serif;
+    color: #08294b;
+}
+
+.layout-professor {
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar-turmas {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 210px;
+    height: 100vh;
+
+    background: #073453;
+    color: #ffffff;
+
+    padding: 24px 14px 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 100;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0 8px;
+}
+
+.logo-icone {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 9px;
+
+    background: #20d5c4;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.logo-area h2 {
+    margin: 0;
+
+    color: white;
+
+    font-size: 20px;
+    line-height: 1.1;
+}
+
+.logo-area span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #8fc0d7;
+
+    font-size: 8px;
+}
+
+
+/* MENU */
+
+.menu-professor {
+    margin-top: 42px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.menu-professor a,
+.sair {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    min-height: 46px;
+
+    padding: 0 14px;
+
+    border-radius: 9px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.menu-professor a i,
+.sair i {
+    width: 17px;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+.menu-professor a:hover {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.menu-professor a.active {
+    background: #1673db;
+}
+
+.menu-professor a.active::before {
+    content: "";
+
+    position: absolute;
+
+    left: -14px;
+    top: 9px;
+
+    width: 3px;
+    height: 28px;
+
+    border-radius: 5px;
+
+    background: #21d5c5;
+}
+
+
+/* RODAPÉ */
+
+.sidebar-rodape {
+    margin-top: auto;
+}
+
+.sair {
+    margin-bottom: 20px;
+}
+
+.sair:hover {
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.frase-sidebar {
+    padding: 17px 10px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.linha-frase {
+    width: 34px;
+    height: 3px;
+
+    margin-bottom: 13px;
+
+    border-radius: 5px;
+
+    background: #20d5c4;
+}
+
+.frase-sidebar p {
+    margin: 0;
+
+    color: #8fc0d7;
+
+    font-size: 9px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   CONTEÚDO
+========================================= */
+
+.main-turmas {
+    margin-left: 210px;
+
+    min-height: 100vh;
+
+    padding: 12px 28px 45px;
+}
+
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.topbar-turmas {
+    min-height: 82px;
+
+    padding: 16px 22px;
+
+    background: white;
+
+    border: 1px solid #e4eaf1;
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    box-shadow: 0 3px 12px rgba(8, 41, 75, 0.04);
+}
+
+.titulo-pagina {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.titulo-icone {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 9px;
+
+    background: #eaf4ff;
+    color: #2388f2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+}
+
+.titulo-pagina h1 {
+    margin: 0;
+
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.titulo-pagina p {
+    margin: 4px 0 0;
+
+    color: #77879a;
+
+    font-size: 10px;
+}
+
+
+/* PROFESSOR */
+
+.professor-area {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.notificacao {
+    position: relative;
+
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #183b5e;
+
+    font-size: 15px;
+}
+
+.notificacao span {
+    position: absolute;
+
+    top: 6px;
+    right: 6px;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: #ef4444;
+}
+
+.avatar-professor {
+    width: 36px;
+    height: 36px;
+
+    border-radius: 50%;
+
+    background: #1673db;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.professor-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.professor-info strong {
+    color: #08294b;
+
+    font-size: 11px;
+}
+
+.professor-info span {
+    color: #7c8b9d;
+
+    font-size: 8px;
+}
+
+
+/* =========================================
+   RESUMO
+========================================= */
+
+.resumo-turmas {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 16px;
+
+    margin-top: 28px;
+}
+
+.resumo-card {
+    min-height: 105px;
+
+    padding: 18px;
+
+    background: white;
+
+    border: 1px solid #e3eaf1;
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    box-shadow: 0 4px 14px rgba(8, 41, 75, 0.04);
+}
+
+.resumo-icone {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 19px;
+}
+
+.resumo-card strong {
+    display: block;
+
+    color: #1375e5;
+
+    font-size: 23px;
+    line-height: 1.1;
+}
+
+.resumo-card span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #66788e;
+
+    font-size: 11px;
+}
+
+
+/* CORES */
+
+.azul {
+    background: #e9f3ff;
+    color: #2388f2;
+}
+
+.verde {
+    background: #e5f9ef;
+    color: #17b967;
+}
+
+.roxo {
+    background: #f1eaff;
+    color: #8148e8;
+}
+
+.vermelho {
+    background: #ffebed;
+    color: #ef5261;
+}
+
+
+/* =========================================
+   PAINEL
+========================================= */
+
+.painel-turmas {
+    margin-top: 20px;
+
+    padding: 22px;
+
+    background: white;
+
+    border: 1px solid #e3eaf1;
+    border-radius: 15px;
+
+    box-shadow: 0 4px 14px rgba(8, 41, 75, 0.04);
+}
+
+
+/* =========================================
+   AÇÕES
+========================================= */
+
+.acoes-turmas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 22px;
+}
+
+.busca-turma {
+    width: min(520px, 100%);
+
+    height: 48px;
+
+    padding: 0 17px;
+
+    border: 1px solid #dce5ee;
+    border-radius: 11px;
+
+    background: #fbfcfe;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.busca-turma i {
+    color: #526b85;
+
+    font-size: 14px;
+}
+
+.busca-turma input {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    color: #163957;
+}
+
+.busca-turma input::placeholder {
+    color: #8997a8;
+}
+
+.btn-nova-turma {
+    min-width: 145px;
+    height: 46px;
+
+    padding: 0 18px;
+
+    border-radius: 10px;
+
+    background: #1683ed;
+    color: white;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.btn-nova-turma:hover {
+    background: #0875da;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   LISTA
+========================================= */
+
+.lista-turmas {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+.turma-card {
+    min-height: 140px;
+
+    padding: 18px;
+
+    border: 1px solid #dfe7ef;
+    border-radius: 14px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(360px, 1.2fr)
+        minmax(380px, 1fr)
+        150px;
+
+    align-items: center;
+
+    gap: 18px;
+
+    transition: 0.2s;
+}
+
+.turma-card:hover {
+    border-color: #bed7ef;
+
+    box-shadow: 0 5px 16px rgba(8, 41, 75, 0.06);
+}
+
+
+/* =========================================
+   TURMA
+========================================= */
+
+.turma-principal {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.turma-icone {
+    width: 62px;
+    height: 62px;
+
+    flex-shrink: 0;
+
+    border-radius: 13px;
+
+    background: #e4f9ef;
+    color: #18bd69;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+}
+
+.turma-dados h2 {
+    margin: 0 0 9px;
+
+    font-size: 17px;
+}
+
+.codigo-area {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+}
+
+.codigo-label {
+    color: #718196;
+
+    font-size: 10px;
+}
+
+.codigo-turma {
+    padding: 6px 12px;
+
+    border: 1px solid #cce3fb;
+    border-radius: 7px;
+
+    background: #edf6ff;
+
+    color: #167de4;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 0.6px;
+}
+
+.btn-copiar {
+    height: 31px;
+
+    padding: 0 11px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #17bd68;
+    color: white;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 6px;
+
+    font-family: inherit;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn-copiar:hover {
+    background: #11a95b;
+}
+
+.btn-copiar.copiado {
+    background: #0f9d55;
+}
+
+.data-criacao {
+    margin-top: 9px;
+
+    color: #718196;
+
+    font-size: 10px;
+}
+
+.data-criacao i {
+    margin-right: 5px;
+
+    color: #52779c;
+}
+
+
+/* =========================================
+   INDICADORES
+========================================= */
+
+.turma-indicadores {
+    min-height: 68px;
+
+    border-left: 1px solid #e6ebf0;
+    border-right: 1px solid #e6ebf0;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    align-items: center;
+}
+
+.indicador {
+    padding: 0 13px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+}
+
+.indicador + .indicador {
+    border-left: 1px solid #e6ebf0;
+}
+
+.indicador-icone {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    border-radius: 9px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+}
+
+.indicador strong {
+    display: block;
+
+    color: #08294b;
+
+    font-size: 17px;
+    line-height: 1.1;
+}
+
+.indicador span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #78889a;
+
+    font-size: 9px;
+}
+
+
+/* =========================================
+   AÇÕES DO CARD
+========================================= */
+
+.acoes-card {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.btn-menu-card {
+    width: 30px;
+    height: 30px;
+
+    border: none;
+
+    background: transparent;
+    color: #52708e;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+.btn-detalhes {
+    min-width: 135px;
+    height: 40px;
+
+    padding: 0 15px;
+
+    border: 1px solid #bcd9f6;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    color: #1477db;
+
+    text-decoration: none;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.btn-detalhes:hover {
+    background: #edf6ff;
+}
+
+
+/* =========================================
+   ESTADOS VAZIOS
+========================================= */
+
+.sem-turmas {
+    padding: 55px 20px;
+
+    text-align: center;
+}
+
+.sem-turmas-icone {
+    width: 62px;
+    height: 62px;
+
+    margin: 0 auto 16px;
+
+    border-radius: 15px;
+
+    background: #eaf4ff;
+    color: #2388f2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+}
+
+.sem-turmas h2 {
+    margin: 0;
+
+    font-size: 18px;
+}
+
+.sem-turmas p {
+    margin: 7px 0 20px;
+
+    color: #75869a;
+
+    font-size: 11px;
+}
+
+.btn-criar-primeira {
+    height: 42px;
+
+    padding: 0 17px;
+
+    border-radius: 9px;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    background: #1683ed;
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.nenhuma-busca {
+    display: none;
+
+    padding: 35px;
+
+    flex-direction: column;
+    align-items: center;
+
+    gap: 9px;
+
+    color: #718196;
+
+    font-size: 11px;
+}
+
+.nenhuma-busca i {
+    font-size: 22px;
+
+    color: #a1afbd;
+}
+
+.nenhuma-busca p {
+    margin: 0;
+}
+
+
+/* =========================================
+   RESPONSIVO
+========================================= */
+
+@media (max-width: 1250px) {
+
+    .resumo-turmas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .turma-card {
+        grid-template-columns: 1fr;
+    }
+
+    .turma-indicadores {
+        border-left: none;
+        border-right: none;
+
+        border-top: 1px solid #e6ebf0;
+        border-bottom: 1px solid #e6ebf0;
+
+        padding: 15px 0;
+    }
+
+    .acoes-card {
+        flex-direction: row-reverse;
+        align-items: center;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .sidebar-turmas {
+        display: none;
+    }
+
+    .main-turmas {
+        margin-left: 0;
+
+        padding: 12px;
+    }
+
+    .professor-info {
+        display: none;
+    }
+
+    .resumo-turmas {
+        grid-template-columns: 1fr;
+    }
+
+    .acoes-turmas {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .busca-turma {
+        width: 100%;
+    }
+
+    .btn-nova-turma {
+        width: 100%;
+    }
+
+    .turma-indicadores {
+        grid-template-columns: 1fr;
+    }
+
+    .indicador {
+        padding: 10px;
+    }
+
+    .indicador + .indicador {
+        border-left: none;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .topbar-turmas {
+        align-items: flex-start;
+    }
+
+    .titulo-pagina p {
+        display: none;
+    }
+
+    .notificacao {
+        display: none;
+    }
+
+    .turma-principal {
+        align-items: flex-start;
+    }
+
+    .turma-icone {
+        width: 48px;
+        height: 48px;
+    }
+
+}
+.form-excluir-turma {
+    display: inline-flex;
+    margin: 0;
+}
+
+.btn-excluir-turma {
+    height: 30px;
+
+    padding: 0 11px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+
+    background: #fff1f2;
+    color: #e5484d;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.btn-excluir-turma:hover {
+    background: #e5484d;
+    border-color: #e5484d;
+    color: #ffffff;
+
+    transform: translateY(-1px);
+}
+
+.btn-excluir-turma i {
+    font-size: 10px;
+}
